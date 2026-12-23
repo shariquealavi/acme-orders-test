@@ -3,5 +3,5 @@ services:
     build: .
     environment:
       PORT: "4100"
-      API_URL: http://api:3000/
+      API_URL: http://api:3000/probe
       DATABASE_URL: postgresql://acme:acme-test@postgres:5432/acme
